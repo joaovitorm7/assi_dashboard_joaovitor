@@ -1,1 +1,1 @@
-# Nome atualizado: João Vitor Maia Ribeiro
+# Nome utilizado: João Vitor Maia Ribeiro
